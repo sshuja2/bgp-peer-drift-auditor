@@ -1,0 +1,28 @@
+{
+  "peers": [
+    {
+      "neighbor": "10.255.0.2",
+      "asn": 4200004001,
+      "state": "Established",
+      "prefixes_received": 120
+    },
+    {
+      "neighbor": "10.255.0.10",
+      "asn": 4200004002,
+      "state": "Established",
+      "prefixes_received": 45
+    },
+    {
+      "neighbor": "192.168.255.15",
+      "asn": 4200004003,
+      "state": "Active",
+      "prefixes_received": 0
+    },
+    {
+      "neighbor": "10.255.0.9",
+      "asn": 4200004004,
+      "state": "Established",
+      "prefixes_received": 5
+    }
+  ]
+}
